@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Packaging Selector</title>
+    <link rel="stylesheet" href="./static.css?v=split-scans" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">PS</div>
+        <div>
+          <h1>AI Packaging Selector</h1>
+          <p>Phase 1 brief intake</p>
+        </div>
+      </div>
+      <label class="role-picker">
+        <span>Role</span>
+        <select id="user"></select>
+      </label>
+    </header>
+
+    <main class="shell">
+      <form id="brief-form" class="form-stack">
+        <section class="panel context-panel">
+          <div class="panel-title-row">
+            <span class="panel-badge">A</span>
+            <h2>Context</h2>
+          </div>
+          <div class="context-grid">
+            <label class="field">
+              <span>Brand</span>
+              <select id="brand">
+                <option value="Little Joys">Little Joys</option>
+                <option value="Be Bodywise">Be Bodywise</option>
+                <option value="Man Matter">Man Matter</option>
+                <option value="Root Labs">Root Labs</option>
+                <option value="OWN">OWN</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Project name</span>
+              <input id="projectName" type="text" value="Kids multivitamin gummy" />
+            </label>
+            <label class="field">
+              <span>Requester</span>
+              <input id="requester" type="text" value="s.ganguly" />
+            </label>
+            <label class="field">
+              <span>Needed by</span>
+              <input id="neededBy" type="date" value="2026-07-15" />
+            </label>
+            <label class="field">
+              <span>Product type</span>
+              <select id="productType">
+                <option value="gummy">gummy</option>
+                <option value="capsule">capsule</option>
+                <option value="tablet">tablet</option>
+                <option value="powder">powder</option>
+                <option value="liquid">liquid</option>
+                <option value="cream">cream</option>
+              </select>
+              <small>Sets barrier &amp; food-contact defaults</small>
+            </label>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="criteria-grid">
+            <label class="field">
+              <span>Fill volume / size</span>
+              <input id="fillValue" type="number" min="0" value="50" />
+            </label>
+            <label class="field">
+              <span>Unit</span>
+              <select id="fillUnit">
+                <option value="ml">ml</option>
+                <option value="g">g</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Neck size (mm) <em>optional</em></span>
+              <input id="neckSizeMm" type="number" min="0" value="24" />
+            </label>
+            <label class="field">
+              <span>Target unit cost (INR) <em>optional</em></span>
+              <input id="targetUnitCostInr" type="number" min="0" />
+            </label>
+            <label class="field">
+              <span>Max MOQ acceptable</span>
+              <input id="maxMoq" type="number" min="0" value="10000" />
+            </label>
+            <label class="field">
+              <span>Max lead time (days)</span>
+              <input id="maxLeadTimeDays" type="number" min="0" value="30" />
+            </label>
+            <div>
+              <span class="label">Preferred regions</span>
+              <div id="regions" class="chips"></div>
+            </div>
+            <label class="toggle-row">
+              <input id="requireSustainableMoc" type="checkbox" />
+              <span>Require recycled / paper-based MOC</span>
+            </label>
+          </div>
+        </section>
+
+        <div id="taxonomy-sections"></div>
+
+        <section class="panel guardrails-panel">
+          <h2>Guardrails</h2>
+          <div id="guardrails"></div>
+        </section>
+
+        <section class="submit-bar">
+          <div>
+            <span>Will search: </span>
+            <strong id="routing-hint">Personal care Bottles</strong>
+          </div>
+          <button id="submit" type="submit">Submit brief</button>
+        </section>
+      </form>
+
+      <aside class="side-stack">
+        <section class="panel results-header">
+          <div>
+            <h2>Matched Options</h2>
+            <p>Internal library results appear first. Web worker rows merge in after the queued search completes.</p>
+          </div>
+          <button id="back-to-brief" type="button">Back to brief</button>
+        </section>
+
+        <section class="panel brief-result-panel" id="brief-result-panel">
+          <div class="results-head">
+            <div>
+              <h2>Submitted brief</h2>
+              <p>Inputs received and recommendations returned against them.</p>
+            </div>
+            <span id="brief-result-total" class="count-pill">0</span>
+          </div>
+          <div id="brief-result-summary" class="brief-result-summary">
+            <p class="notice">Submit a brief to see the input and output summary.</p>
+          </div>
+        </section>
+
+        <section class="panel" id="rbac-panel" hidden>
+          <h2>RBAC</h2>
+          <p class="notice danger">This role can inspect audit history but cannot submit a packaging brief.</p>
+        </section>
+
+        <section class="panel database-panel">
+          <div class="results-head">
+            <div>
+              <h2>Database scan</h2>
+              <p id="library-status">Loading internal library...</p>
+            </div>
+            <span id="library-result-count" class="count-pill">0</span>
+          </div>
+          <div id="match-results" class="match-results">
+            <p class="notice">Submit a brief to scan the internal packaging library.</p>
+          </div>
+          <div id="vendor-review" class="vendor-review" hidden>
+            <div class="vendor-review-panel" role="dialog" aria-modal="true" aria-labelledby="vendor-review-title">
+              <button id="vendor-review-close" class="icon-close" type="button" aria-label="Close vendor review">x</button>
+              <div id="vendor-review-content"></div>
+            </div>
+          </div>
+          <section class="mockup-card">
+            <div class="mockup-heading">
+              <span class="mockup-step">05</span>
+              <div class="mockup-icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" role="img">
+                  <path d="M43.5 5.5c-8.9 1.8-17 8.1-23.8 18.6l-9.8.2c-1.4 0-2.7.8-3.4 2l-5 8.6c-.8 1.4.2 3.1 1.8 3.1h11.2c-.1 1.2 0 2.4.1 3.6l-5 5c-.8.8-.8 2 0 2.8l5 5c.8.8 2 .8 2.8 0l5-5c1.2.2 2.4.2 3.6.1v11.2c0 1.6 1.7 2.6 3.1 1.8l8.6-5c1.2-.7 2-2 2-3.4l.2-9.8c10.5-6.8 16.8-14.9 18.6-23.8.8-4.1.6-8.3-.6-12.3-4-1.2-8.2-1.4-12.3-.6ZM44 24.8a5.3 5.3 0 1 1 0-10.6 5.3 5.3 0 0 1 0 10.6Z" />
+                </svg>
+              </div>
+              <h3>Digital Mockup</h3>
+            </div>
+            <div class="mockup-workbench">
+              <div class="mockup-preview" aria-label="Digital packaging mockup preview">
+                <model-viewer
+                  id="mockup-model-viewer"
+                  class="mockup-model-viewer"
+                  camera-controls
+                  auto-rotate
+                  auto-rotate-delay="800"
+                  interaction-prompt="none"
+                  shadow-intensity="0.85"
+                  exposure="0.95"
+                  environment-image="neutral"
+                  hidden
+                ></model-viewer>
+                <div id="mockup-model-fallback" class="mockup-model-fallback">
+                  <img id="mockup-fallback-image" alt="" hidden />
+                  <strong id="mockup-fallback-title">No 3D model attached</strong>
+                  <span>Attach a GLB/GLTF file or model_url to review this pack in 3D.</span>
+                </div>
+                <p id="mockup-pack-note">Top ranked pack will appear here after matching.</p>
+              </div>
+              <div class="mockup-controls">
+                <label class="field">
+                  <span>Selected pack</span>
+                  <select id="mockup-pack-select"></select>
+                </label>
+                <label class="field">
+                  <span>Artwork image</span>
+                  <input id="mockup-upload" type="file" accept="image/*" />
+                </label>
+                <label class="field">
+                  <span>3D model file</span>
+                  <input id="mockup-model-upload" type="file" accept=".glb,.gltf,model/gltf-binary,model/gltf+json" />
+                </label>
+                <label class="field">
+                  <span>3D model URL</span>
+                  <input id="mockup-model-url" type="url" placeholder="https://.../pack.glb" />
+                </label>
+                <label class="field">
+                  <span>Label text</span>
+                  <input id="mockup-label-text" type="text" value="Kids multivitamin gummy" />
+                </label>
+                <label class="field">
+                  <span>Pack style</span>
+                  <select id="mockup-style">
+                    <option value="bottle">Bottle</option>
+                    <option value="jar">Jar</option>
+                    <option value="tube">Tube</option>
+                    <option value="pouch">Pouch</option>
+                    <option value="closure">Closure</option>
+                    <option value="pump">Pump</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+          </section>
+        </section>
+
+        <section class="panel web-panel">
+          <div class="results-head">
+            <div>
+              <h2>Web search</h2>
+              <p id="web-status">Worker demo is ready. Submit a brief to scan live web sources separately.</p>
+            </div>
+            <span id="web-result-count" class="count-pill">0</span>
+          </div>
+          <div id="web-reports" class="web-reports"></div>
+          <div id="web-results" class="match-results">
+            <p class="notice">Submit a brief to scan live web sources.</p>
+          </div>
+        </section>
+
+        <details class="panel technical-panel">
+          <summary>
+            <span>Advanced</span>
+            <strong>Technical payload</strong>
+          </summary>
+          <p class="helper-text">
+            This is the structured brief sent to matching in Phase 2.
+          </p>
+          <pre id="brief-preview" class="json-preview">Submit once to serialize the Phase 2 input contract.</pre>
+        </details>
+
+        <section class="panel audit-panel">
+          <h2>Audit Log</h2>
+          <div id="audit-log"></div>
+        </section>
+      </aside>
+    </main>
+
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+    <script src="./static-app.js?v=split-scans"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+{
+  "BOTTLE/PACK": {
+    "PACK FORMAT": ["RIGID", "FLEXIBLE"],
+    "PACK TYPE": ["Bottle", "Jar", "Flexible", "Thermo Form", "Tube", "Tottle", "Can", "Capsule"],
+    "PACK MOC": ["PET", "PP", "HDPE", "Glass", "PET G", "LamiTube", "Co-Ex Tube", "Tin", "Aluminium", "R-PET", "R-HDPE", "Paper Based", "PVC", "Soft Gel", "Hard Gel", "Multilayer"],
+    "PACK SHAPE": ["Round", "Oval", "Square/ Rectangle", "Round profiled", "Oval Profiled", "Square Profiled", "Profiled", "Hexagonal Profiled"],
+    "PACK APPEARANCE": ["Opaque", "Transparent", "3 side sealed", "Stand UP Pouch", "2 side seal + centre seal", "Tinted", "Frosted", "Gusseted Pouch", "Spouted Pouch"],
+    "PACK FINISH": ["Gloss", "Matt", "Textured"],
+    "PACK EFFECT": ["Metallic", "Pearlescent", "Coating", "Golden", "UV Metallization", "Soft Touch", "Embossing", "Debossing"]
+  },
+  "CAPS & CLOSURES": {
+    "DISPENSING SYSTEM": ["Screw On + Flip Top Cap", "Screw On Cap + Plug", "Screw On Cap", "Screw On + Applicator", "Snap Fit + Flip Top", "Snap Fit + Applicator", "Lotion Pump", "Serum Pump", "Spray Pump", "Closed Top", "Spout Cap", "Lug cap", "Disc top cap", "2 orifice Pump", "Twist & Turn Cap", "Screw On Cap with Lid", "Face Applicator", "Foam Pump", "Foam Applicator", "Flip Spout Cap", "Aerosol Valve + Actuator", "Aerosol Valve + Spray through Cap", "Airless Pump", "Dropper"],
+    "CAP MOC": ["PP", "Metal", "HDPE", "Cork", "PS", "SAN"],
+    "CAP COLOR": ["Opaque", "Metallic MB", "Transparent", "Transluscent", "Opaque Bi-injection", "Transluscent Bi-injection", "Transluscent + Opaque"],
+    "CAP FINISH 1": ["Metal Sleeve", "UV Metalisation", "Gloss", "Matt", "Hydrographic Printing/ Neck Sleeve", "Matt + Gloss"],
+    "CAP EMBELLISHMENT 1": ["Pad Printing", "Foil Stamping", "Laser Etching", "Knurling / Grips", "RO Caps", "Wooden/ Marble Finish", "Metallic Finish", "Marble Finish", "Metallic Matt Finish", "Matt Finish", "Bi-Color", "Emboss/Deboss"]
+  },
+  "SECONDARY PACKAGING": {
+    "EMBELLISHMENT": ["Spot UV", "Foil stamping", "Shimmering", "Holographic", "3D effect", "Emboss", "Deboss", "Spot Raised UV", "Textured UV"],
+    "FINISH": ["Gloss Varnish/ Lamination", "Matt Varnish/ Lamination", "Textured", "Metallic/ Pearlescent", "Matt + Gloss", "Screen Printing", "Soft Touch Lamination"],
+    "PACK SHAPE": ["4 Panel Carton", "Profile Carton", "Clamshel Blister", "Backercard Blister", "Center seal Flow wrap", "Gusseted Flow wrap", "Round Cannister", "Shaped Cannister", "Round"],
+    "MOC": ["Paperboard", "APET", "PP", "PET", "PVC", "Plastic Laminate", "Paper Laminate", "Cloth Fibre", "Tin"],
+    "PACK TYPE": ["Mono Carton", "Blister Pack", "Flow wrap / Pouch", "Cloth Bag", "Gift Box", "Cannister", "Tin Container", "Banding", "Shrink wrap", "Jar", "PP Carton"]
+  },
+  "DECORATION": {
+    "PROCESS": ["Pressure Sensitive Label", "Shrink Sleeve", "Screen Printing", "In mould Label", "Pad Printing", "Dry Offset Printing", "Screen Printing + Label", "Heat Transfer Label", "Strip Gum Label"],
+    "PLACEMENT": ["Full Body", "Front & Back", "Wrap-Around", "3 Side Labeling", "4 Side Labeling", "Booklet Label"],
+    "LABEL SHAPE": ["Square", "Rectangular", "Profiled", "Oval", "Round"],
+    "TYPE": ["Transparent", "Opaque", "Transparent + Opaque", "Tinted"],
+    "MOC": ["PET", "PP", "PE/ Flexiprint", "PVC", "Paper", "Metallized paper", "Met PET", "Hybrid"],
+    "FINISH": ["Gloss Varnish/ Lamination", "Matt Varnish/ Lamination", "Textured", "Metallic/ Pearlescent", "Matt + Gloss", "Screen Printing", "Soft Touch Lamination"],
+    "EMBELLISHMENT": ["Spot UV", "Foil stamping", "Shimmering", "Holographic", "3D effect", "Emboss", "Deboss", "Spot Raised UV", "Textured UV"]
+  }
+}

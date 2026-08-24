@@ -1,0 +1,260 @@
+{
+  "generated_at": "2026-06-15T12:04:42.922Z",
+  "normalized_query": "pet 50ml bottle 24mm neck",
+  "ttl_hours": 24,
+  "source_reports": [
+    {
+      "source": "IndiaMART",
+      "status": "ok",
+      "cache_hit": true,
+      "listings": 2,
+      "compliance_note": "API-first. Confirm official access or written permission before scraping product listings."
+    },
+    {
+      "source": "TradeIndia",
+      "status": "ok",
+      "cache_hit": true,
+      "listings": 1,
+      "compliance_note": "API/contact-first. Enable scraping only after ToS and robots.txt review."
+    },
+    {
+      "source": "Alibaba",
+      "status": "ok",
+      "cache_hit": true,
+      "listings": 1,
+      "compliance_note": "Prefer Alibaba Open Platform or supplier-provided feeds. Headless scraping requires approval."
+    },
+    {
+      "source": "Made-in-China",
+      "status": "disabled",
+      "error": "Simulated adapter failure: layout changed or 403.",
+      "compliance_note": "API/permission-first. This adapter is isolated so it can be disabled if access is not allowed."
+    }
+  ],
+  "options": [
+    {
+      "id": "web_dfa6ff5b9f94a936",
+      "source": "web",
+      "source_sheet": "IndiaMART",
+      "source_url": "https://www.indiamart.com/example/pet-bottle-50ml",
+      "sku": null,
+      "supplier_name": "Takemoto Yohki India Pvt. Ltd.",
+      "contacts": [],
+      "region": "India",
+      "location_raw": "Delhi",
+      "category": "Bottle",
+      "pack_moc": [
+        "PET"
+      ],
+      "material_components": [
+        {
+          "component": "Pack",
+          "material": "PET"
+        }
+      ],
+      "size_value": 57,
+      "size_unit": "ml",
+      "ofc_value": null,
+      "ofc_unit": null,
+      "neck_size_mm": 24,
+      "weight_g": null,
+      "cap_weight_g": null,
+      "colours": [],
+      "moq_tiers": [
+        10000
+      ],
+      "moq_min": 10000,
+      "lead_time_days": 25,
+      "unit_cost": null,
+      "image_ref": null,
+      "raw": {
+        "title": "50 ml PET bottle 24 mm neck",
+        "supplier": "Takemoto Yohki India Pvt. Ltd.",
+        "location": "Delhi",
+        "material": "PET",
+        "size": "57 ml",
+        "neck": "24 mm",
+        "moq": "10000",
+        "leadTime": "25 days",
+        "url": "https://www.indiamart.com/example/pet-bottle-50ml",
+        "source": "indiamart",
+        "source_name": "IndiaMART",
+        "query": "pet 50ml bottle 24mm neck"
+      },
+      "ingested_at": "2026-06-15T12:04:42.824Z",
+      "confidence": 1,
+      "origin": "web",
+      "sources_seen": [
+        "IndiaMART"
+      ]
+    },
+    {
+      "id": "web_79824da1d447bc34",
+      "source": "web",
+      "source_sheet": "IndiaMART",
+      "source_url": "https://www.indiamart.com/example/cosmetic-pet-bottle",
+      "sku": null,
+      "supplier_name": "Arihant Packaging",
+      "contacts": [],
+      "region": "India",
+      "location_raw": "Mumbai",
+      "category": "Bottle",
+      "pack_moc": [
+        "PET"
+      ],
+      "material_components": [
+        {
+          "component": "Pack",
+          "material": "PET"
+        }
+      ],
+      "size_value": 50,
+      "size_unit": "ml",
+      "ofc_value": null,
+      "ofc_unit": null,
+      "neck_size_mm": 24,
+      "weight_g": null,
+      "cap_weight_g": null,
+      "colours": [],
+      "moq_tiers": [
+        5000
+      ],
+      "moq_min": 5000,
+      "lead_time_days": 20,
+      "unit_cost": null,
+      "image_ref": null,
+      "raw": {
+        "title": "PET cosmetic bottle 50 ml",
+        "supplier": "Arihant Packaging",
+        "location": "Mumbai",
+        "material": "PET",
+        "size": "50 ml",
+        "neck": "24 mm",
+        "moq": "5000",
+        "leadTime": "20 days",
+        "url": "https://www.indiamart.com/example/cosmetic-pet-bottle",
+        "source": "indiamart",
+        "source_name": "IndiaMART",
+        "query": "pet 50ml bottle 24mm neck"
+      },
+      "ingested_at": "2026-06-15T12:04:42.825Z",
+      "confidence": 1,
+      "origin": "web",
+      "sources_seen": [
+        "IndiaMART"
+      ]
+    },
+    {
+      "id": "web_5ce763c917874c85",
+      "source": "web",
+      "source_sheet": "TradeIndia",
+      "source_url": "https://www.tradeindia.com/example/pet-bottle-gummy",
+      "sku": null,
+      "supplier_name": "Naphla Packaging",
+      "contacts": [],
+      "region": "India",
+      "location_raw": "Ahmedabad",
+      "category": "Bottle",
+      "pack_moc": [
+        "PET"
+      ],
+      "material_components": [
+        {
+          "component": "Pack",
+          "material": "PET"
+        }
+      ],
+      "size_value": 60,
+      "size_unit": "ml",
+      "ofc_value": null,
+      "ofc_unit": null,
+      "neck_size_mm": 24,
+      "weight_g": null,
+      "cap_weight_g": null,
+      "colours": [],
+      "moq_tiers": [
+        10000
+      ],
+      "moq_min": 10000,
+      "lead_time_days": 28,
+      "unit_cost": null,
+      "image_ref": null,
+      "raw": {
+        "title": "PET bottle for nutraceutical gummies",
+        "supplier": "Naphla Packaging",
+        "location": "Ahmedabad",
+        "material": "PET",
+        "size": "60 ml",
+        "neck": "24 mm",
+        "moq": "10000",
+        "leadTime": "28 days",
+        "url": "https://www.tradeindia.com/example/pet-bottle-gummy",
+        "source": "tradeindia",
+        "source_name": "TradeIndia",
+        "query": "pet 50ml bottle 24mm neck"
+      },
+      "ingested_at": "2026-06-15T12:04:42.872Z",
+      "confidence": 1,
+      "origin": "web",
+      "sources_seen": [
+        "TradeIndia"
+      ]
+    },
+    {
+      "id": "web_325f260d7bb059af",
+      "source": "web",
+      "source_sheet": "Alibaba",
+      "source_url": "https://www.alibaba.com/example/50ml-pet-bottle",
+      "sku": null,
+      "supplier_name": "Guangzhou Packwell",
+      "contacts": [],
+      "region": "China",
+      "location_raw": "Guangzhou",
+      "category": "Bottle",
+      "pack_moc": [
+        "PET"
+      ],
+      "material_components": [
+        {
+          "component": "Pack",
+          "material": "PET"
+        }
+      ],
+      "size_value": 50,
+      "size_unit": "ml",
+      "ofc_value": null,
+      "ofc_unit": null,
+      "neck_size_mm": 24,
+      "weight_g": null,
+      "cap_weight_g": null,
+      "colours": [],
+      "moq_tiers": [
+        30000
+      ],
+      "moq_min": 30000,
+      "lead_time_days": 35,
+      "unit_cost": null,
+      "image_ref": null,
+      "raw": {
+        "title": "50ml PET supplement bottle",
+        "supplier": "Guangzhou Packwell",
+        "location": "Guangzhou",
+        "material": "PET",
+        "size": "50 ml",
+        "neck": "24 mm",
+        "moq": "30000",
+        "leadTime": "35 days",
+        "url": "https://www.alibaba.com/example/50ml-pet-bottle",
+        "source": "alibaba",
+        "source_name": "Alibaba",
+        "query": "pet 50ml bottle 24mm neck"
+      },
+      "ingested_at": "2026-06-15T12:04:42.921Z",
+      "confidence": 1,
+      "origin": "web",
+      "sources_seen": [
+        "Alibaba"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,693 @@
+{
+  "source": "C:\\Users\\Mosaic\\Downloads\\PLAY BOOK ATRIBUTES.xlsx",
+  "sections": [
+    "BOTTLE/PACK",
+    "CAPS & CLOSURES"
+  ],
+  "exportedImages": 104,
+  "missingImages": 5,
+  "items": {
+    "BOTTLE/PACK": {
+      "PACK FORMAT": {
+        "RIGID": {
+          "image": "assets/playbook/bottle-pack__pack-format__rigid.jpeg",
+          "description": "It is defined as unable to bend or be forced out of shape; not flexible.",
+          "sourceHint": "playbook attributes/ rigid pack format.jpg",
+          "row": 2
+        },
+        "FLEXIBLE": {
+          "image": "assets/playbook/bottle-pack__pack-format__flexible.jpeg",
+          "description": "It is defined as any package or part of a package whose shape can readily be changed when filled or during use.",
+          "sourceHint": "playbook attributes/ flexiblepack format.jpg",
+          "row": 3
+        }
+      },
+      "PACK TYPE": {
+        "Bottle": {
+          "image": "assets/playbook/bottle-pack__pack-type__bottle.jpeg",
+          "description": "A bottle is a narrow-necked container made of an impermeable material in various shapes and sizes that stores and transports liquids.",
+          "sourceHint": "playbook attributes/ bottle pack type.jpg",
+          "row": 4
+        },
+        "Jar": {
+          "image": "assets/playbook/bottle-pack__pack-type__jar.jpeg",
+          "description": "A jar is a rigid, cylindrical or slightly conical container, typically made of glass, ceramic, or plastic, with a wide mouth or opening that can be closed with a lid, screw cap, lug cap, cork stopper, roll-on cap, crimp-on cap, press-on cap, plastic shrink, heat sealed lidding film, an inner seal, a tamper-evident band, or other suitable means.",
+          "sourceHint": "playbook attributes/ jar pack type.jpg",
+          "row": 5
+        },
+        "Flexible": {
+          "image": "assets/playbook/bottle-pack__pack-type__flexible.jpeg",
+          "description": "It is defined as any package or part of a package whose shape can readily be changed when filled or during use.",
+          "sourceHint": "playbook attributes/ flexible pack type.jpg",
+          "row": 6
+        },
+        "Thermo Form": {
+          "image": "assets/playbook/bottle-pack__pack-type__thermo-form.jpeg",
+          "description": "Thermoforming is a process where rigid plastics, closed-cell foams, or other specialty materials are heated to a pliable forming temperature, formed to a specific shape in a mold, and trimmed to create a usable product.",
+          "sourceHint": "playbook attributes/ thermoform pack type.jpg",
+          "row": 7
+        },
+        "Tube": {
+          "image": "assets/playbook/bottle-pack__pack-type__tube.jpeg",
+          "description": "A tube is a cylindrical, hollow piece with a round or oval profile, made of plastic, paperboard, aluminum, or other metal",
+          "sourceHint": "playbook attributes/ tube pack type.jpg",
+          "row": 8
+        },
+        "Tottle": {
+          "image": "assets/playbook/bottle-pack__pack-type__tottle.jpeg",
+          "description": "Tottle bottles are plastic tubes that stand on their head cap. Plastic tottle bottles are commonly used for beauty and hygiene products, and most are made with medium density polyethylene (MDPE), as the plastic is shock-absorbent and shatter-resistant.",
+          "sourceHint": "playbook attributes/ tottle pack type.jpg",
+          "row": 9
+        },
+        "Can": {
+          "image": "assets/playbook/bottle-pack__pack-type__can.jpeg",
+          "description": "Cans are the most commonly used metal packaging and are made from steel or aluminum",
+          "sourceHint": "playbook attributes/ cans pack type.jpg",
+          "row": 10
+        },
+        "Capsule": {
+          "image": "assets/playbook/bottle-pack__pack-type__capsule.jpeg",
+          "description": "capsules are one-piece capsules i.e. they are made in one action",
+          "sourceHint": "playbook attributes/ capsule pack type.jpg",
+          "row": 11
+        }
+      },
+      "PACK MOC": {
+        "PET": {
+          "image": "assets/playbook/bottle-pack__pack-moc__pet.jpeg",
+          "description": "PET is the most common thermoplastic polymer resin of the polyester family and is used in fibres for clothing, containers for liquids and foods, and thermoforming for manufacturing, and in combination with glass fibre for engineering resins.[",
+          "sourceHint": "playbook attributes/ PET pack moc.jpg",
+          "row": 12
+        },
+        "PP": {
+          "image": "assets/playbook/bottle-pack__pack-moc__pp.jpeg",
+          "description": "Polypropylene (PP) is a thermoplastic \u201caddition polymer\u201d made from the combination of propylene monomers. It is used in a variety of applications to include packaging for consumer products, plastic parts for various industries including the automotive industry, special devices like living hinges, and textiles.",
+          "sourceHint": "playbook attributes/ PP pack moc.jpg",
+          "row": 13
+        },
+        "HDPE": {
+          "image": "assets/playbook/bottle-pack__pack-moc__hdpe.jpeg",
+          "description": "HDPE is a hydrocarbon polymer prepared from ethylene/petroleum by a catalytic process. It is a kind of thermoplastic which is famous for its tensile strength. Its unique properties can stand high temperatures.",
+          "sourceHint": "playbook attributes/ HDPE pack moc.jpg",
+          "row": 14
+        },
+        "Glass": {
+          "image": "assets/playbook/bottle-pack__pack-moc__glass.jpeg",
+          "description": "Glass is a solid-like and transparent material, made from natural and abundant raw materials (sand, soda ash and limestone) that are melted at very high temperature to form a new material.",
+          "sourceHint": "playbook attributes/ glass pack moc.jpg",
+          "row": 15
+        },
+        "PET G": {
+          "image": "assets/playbook/bottle-pack__pack-moc__pet-g.jpeg",
+          "description": "Polyethylene terephthalate glycol is a thermoplastic polyester commonly used in manufacturing. The PET component is what is commonly found in plastic beverage bottles and food products. The G stands for glycol, which adds durability and strength, and contributes to the compound's impact resistance and ability to withstand high temperatures.",
+          "sourceHint": "playbook attributes/ PET-G pack moc.jpg",
+          "row": 16
+        },
+        "LamiTube": {
+          "image": "assets/playbook/bottle-pack__pack-moc__lamitube.png",
+          "description": "Laminated squeeze tubes offer a form of tube material with the advantages of plastic but with barrier properties close to those of metal.",
+          "sourceHint": "playbook attributes/ lami tube pack moc.png",
+          "row": 17
+        },
+        "Co-Ex Tube": {
+          "image": "assets/playbook/bottle-pack__pack-moc__co-ex-tube.jpeg",
+          "description": "Co-extrusion presses two or more materials through a single die, resulting in one piece. It requires two or more extruders, each providing a pre-measured quantity of molten plastics for the end product.",
+          "sourceHint": "playbook attributes/ co- ex tube pack moc.jpg",
+          "row": 18
+        },
+        "Tin": {
+          "image": "assets/playbook/bottle-pack__pack-moc__tin.jpeg",
+          "description": "A container, usually cylindrical, made out of sheet metal coated with tin, or aluminum",
+          "sourceHint": "playbook attributes/ tin pack moc.jpg",
+          "row": 19
+        },
+        "Aluminium": {
+          "image": "assets/playbook/bottle-pack__pack-moc__aluminium.jpeg",
+          "description": "Aluminium is used in food containers for different reasons: it provides a very good barrier to protect food against light and air and preserves food quality;",
+          "sourceHint": "playbook attributes/ aluminium pack moc.jpg",
+          "row": 20
+        },
+        "R-PET": {
+          "image": null,
+          "description": "PET that has already been used at least once, recycled, and put back into use",
+          "sourceHint": "playbook attributes/",
+          "row": 21
+        },
+        "R-HDPE": {
+          "image": null,
+          "description": "R- HDPE is a plastic made from recycled High Density Polythene.",
+          "sourceHint": "playbook attributes/",
+          "row": 22
+        },
+        "Paper Based": {
+          "image": "assets/playbook/bottle-pack__pack-moc__paper-based.jpeg",
+          "description": "Paper-based packaging \u2014 products like cardboard, paperboard, shipping sacks, and paper bags \u2014 is made from renewable resources (recycled paper fiber and trees) that are replanted to ensure a sustainable supply",
+          "sourceHint": "playbook attributes/ paper based pack moc.jpg",
+          "row": 23
+        },
+        "PVC": {
+          "image": "assets/playbook/bottle-pack__pack-moc__pvc.jpeg",
+          "description": "A synthetic thermoplastic material made by polymerizing vinyl chloride. The properties depend on the added plasticizer. The flexible forms are used in hosepipes, insulation, shoes, garments, etc.",
+          "sourceHint": "playbook attributes/ PVC pack moc.jpg",
+          "row": 24
+        },
+        "Soft Gel": {
+          "image": "assets/playbook/bottle-pack__pack-moc__soft-gel.png",
+          "description": "Soft gel capsules are typically a gelatin-based shell, containing a liquid. They can be used as a dosage form for a variety of medicines, including complementary medicines, such as vitamins",
+          "sourceHint": "playbook attributes/ soft gel.png",
+          "row": 25
+        },
+        "Hard Gel": {
+          "image": "assets/playbook/bottle-pack__pack-moc__hard-gel.png",
+          "description": "A hard gelatin capsule is a type of capsule that is usually used to contain medicine in the form of dry powder or very small pellets.",
+          "sourceHint": "playbook attributes/ hard gel pack moc.png",
+          "row": 26
+        },
+        "Multilayer": {
+          "image": "assets/playbook/bottle-pack__pack-moc__multilayer.png",
+          "description": "Any structure or system with several layers, especially a system of multiple monolayers",
+          "sourceHint": "playbook attributes/ multilayer pack moc.png",
+          "row": 27
+        }
+      },
+      "PACK SHAPE": {
+        "Round": {
+          "image": "assets/playbook/bottle-pack__pack-shape__round.jpeg",
+          "description": "A circle is a round-shaped figure that has no corners or edges. In geometry, a circle can be defined as a closed, two-dimensional curved shape.",
+          "sourceHint": "playbook attributes/ round shape.jpg",
+          "row": 28
+        },
+        "Oval": {
+          "image": "assets/playbook/bottle-pack__pack-shape__oval.jpeg",
+          "description": "An oval shape is a 2D shape, similar to an egg, that has no straight lines and vertices. The oval shape has one flat face, which does no self-intersect at any point.",
+          "sourceHint": "playbook attributes/ oval shape.jpg",
+          "row": 29
+        },
+        "Square/ Rectangle": {
+          "image": "assets/playbook/bottle-pack__pack-shape__square-rectangle.jpeg",
+          "description": "A square/ rectangular is considered a quadrilateral or a 4-sided polygon.",
+          "sourceHint": "playbook attributes/ square or rectangular shape.jpg",
+          "row": 30
+        },
+        "Round profiled": {
+          "image": "assets/playbook/bottle-pack__pack-shape__round-profiled.jpeg",
+          "description": "The slight deviation from the round shape giving a new and different shape with aesthetic appeal is called as round profiled",
+          "sourceHint": "playbook attributes/ round profiled shape.jpg",
+          "row": 31
+        },
+        "Oval Profiled": {
+          "image": "assets/playbook/bottle-pack__pack-shape__oval-profiled.jpeg",
+          "description": "The oval bottle has an elliptic shaped base, within the oval bottle family there are a number of unique shapes ranging from hip-flask to taper. The hip-flask offers straight sides, while the other oval bottle options taper at the top around the neck.",
+          "sourceHint": "playbook attributes/ oval profiled shape.jpg",
+          "row": 32
+        },
+        "Square Profiled": {
+          "image": "assets/playbook/bottle-pack__pack-shape__square-profiled.jpeg",
+          "description": "The deviation from the square shape forming a slight different shape than square giving aesthetic look.",
+          "sourceHint": "playbook attributes/ square profiled shape.jpg",
+          "row": 33
+        },
+        "Profiled": {
+          "image": "assets/playbook/bottle-pack__pack-shape__profiled.jpeg",
+          "description": "Any deviation from a particular shape giving a different and aesthetic look.",
+          "sourceHint": "playbook attributes/ profiled shape.jpg",
+          "row": 34
+        },
+        "Hexagonal Profiled": {
+          "image": "assets/playbook/bottle-pack__pack-shape__hexagonal-profiled.jpeg",
+          "description": "The deviation from the hexagonal shape is called as hexagonal profiled.",
+          "sourceHint": "playbook attributes/ hexagonal profiled.jpg",
+          "row": 35
+        }
+      },
+      "PACK APPEARANCE": {
+        "Opaque": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__opaque.jpeg",
+          "description": "Not transmitting or reflecting light or radiant energy; impenetrable to sight",
+          "sourceHint": "playbook attributes/ opaque appearance.jpg",
+          "row": 36
+        },
+        "Transparent": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__transparent.jpeg",
+          "description": "If you are able to see clearly through an object, it is allowing light to pass through it and is transparent.",
+          "sourceHint": "playbook appearance/ transparent appearance.jpg",
+          "row": 37
+        },
+        "3 side sealed": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__3-side-sealed.png",
+          "description": "Also known as a flat pouch, the 3 Side seal is a pre-made alternative to form fill and seal packaging.",
+          "sourceHint": "playbook attributes/ 3 side sealed.png",
+          "row": 38
+        },
+        "Stand UP Pouch": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__stand-up-pouch.jpeg",
+          "description": "Stand-up pouch is a type of flexible packaging which is able to stand erect on its bottom for display, storage, and use.",
+          "sourceHint": "playbook attributes/ stand up pouch.jpg",
+          "row": 39
+        },
+        "2 side seal + centre seal": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__2-side-seal-centre-seal.jpeg",
+          "description": "Two Side Seal + Centre seal Pouches are qualitative and economical flat pouches, which are made from one piece of film and sealed on the two sides & at the centre and top or the top is left open for filling the content.",
+          "sourceHint": "playbook attributes/ 2 side seal + centre seal.jpg",
+          "row": 40
+        },
+        "Tinted": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__tinted.jpeg",
+          "description": "A usually slight or pale coloration : hue. Any of various lighter or darker shades of a color",
+          "sourceHint": "playbook attributes/ tinted appearance.jpeg",
+          "row": 41
+        },
+        "Frosted": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__frosted.jpeg",
+          "description": "Something covered with or having frost. made frostlike in appearance, as certain translucent glass: a frosted window; a frosted light bulb. coated or decorated with frosting or icing, as a cake.",
+          "sourceHint": "playbook attributes/ frosted appearance.jpg",
+          "row": 42
+        },
+        "Gusseted Pouch": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__gusseted-pouch.jpeg",
+          "description": "Gusseted pouches are pouches have extra packaging film sealed to the side or the bottom of the pouch that allows it to expand when it is filled, thereby providing more storage capacity over a flat pouch.",
+          "sourceHint": "playbook attributes/ gussetted pouch appearance.jpg",
+          "row": 43
+        },
+        "Spouted Pouch": {
+          "image": "assets/playbook/bottle-pack__pack-appearance__spouted-pouch.png",
+          "description": "Spouted pouches are re-closable and produced with a weld spout and a cap. These spouts can be engineered for spill control, convenience and safety and hence suitable for liquid range of products like beverages, sauces or cleaning agents.",
+          "sourceHint": "playbook attributes/ spouted pouch.png",
+          "row": 44
+        }
+      },
+      "PACK FINISH": {
+        "Gloss": {
+          "image": "assets/playbook/bottle-pack__pack-finish__gloss.png",
+          "description": "A reflective or shiny surface, usually on a photograph but also sometimes on metal, paper, paint, etc.",
+          "sourceHint": "playbook attributes/ gloss pack finish.png",
+          "row": 45
+        },
+        "Matt": {
+          "image": "assets/playbook/bottle-pack__pack-finish__matt.jpeg",
+          "description": "A dull finish or surface, as opposed to a shiny one",
+          "sourceHint": "playbook attributes/ matt pack finish.jpg",
+          "row": 46
+        },
+        "Textured": {
+          "image": "assets/playbook/bottle-pack__pack-finish__textured.jpeg",
+          "description": "Textured finish means a rough surface produced by spraying and splattering large drops of coating onto a previously applied coating.",
+          "sourceHint": "playbook attributes/ textured pack finish.jpg",
+          "row": 47
+        }
+      },
+      "PACK EFFECT": {
+        "Metallic": {
+          "image": "assets/playbook/bottle-pack__pack-effect__metallic.jpeg",
+          "description": "Metallic is used to describe a surface or colour that has the appearance of metal.",
+          "sourceHint": "playbook attributes/ metallic pack finish.jpg",
+          "row": 48
+        },
+        "Pearlescent": {
+          "image": "assets/playbook/bottle-pack__pack-effect__pearlescent.jpeg",
+          "description": "The pearlescent lustre is created by ceramic crystals in the paint that both reflect and refract light.",
+          "sourceHint": "playbook attributes/ Pearlescent pack effect.jpg",
+          "row": 49
+        },
+        "Coating": {
+          "image": "assets/playbook/bottle-pack__pack-effect__coating.jpeg",
+          "description": "The final layer applied in a coating protection system. A finish coat serves as a feature used to enhance aesthetics and environmental protection. It is used to enhance the corrosion protection of a material by ensuring added resistance",
+          "sourceHint": "playbook attributes/ coating pack effect.jpg",
+          "row": 50
+        },
+        "Golden": {
+          "image": "assets/playbook/bottle-pack__pack-effect__golden.jpeg",
+          "description": "Being or having the color gold or the color of gold",
+          "sourceHint": "playbook attributes/ golden pack effect.jpg",
+          "row": 51
+        },
+        "UV Metallization": {
+          "image": "assets/playbook/bottle-pack__pack-effect__uv-metallization.jpeg",
+          "description": "The combination of UV painting(UV curable) and vacuum evaporation of aluminium coating.",
+          "sourceHint": "playbook attributes/ UV metallisation.jpg",
+          "row": 52
+        },
+        "Soft Touch": {
+          "image": "assets/playbook/bottle-pack__pack-effect__soft-touch.jpeg",
+          "description": "Any finishing method adding a soft or slippery feel to print materials.",
+          "sourceHint": "playbook attributes/ soft touch effect.jpg",
+          "row": 53
+        },
+        "Embossing": {
+          "image": "assets/playbook/bottle-pack__pack-effect__embossing.jpeg",
+          "description": "The process of creating a raised image, design, or text on a material, such as paper, leather, or metal sheets",
+          "sourceHint": "playbook attributes/ embossing.jpg",
+          "row": 54
+        },
+        "Debossing": {
+          "image": "assets/playbook/bottle-pack__pack-effect__debossing.png",
+          "description": "Debossing is the opposite of embossing as you are creating an indent in the material you are using",
+          "sourceHint": "playbook attributes/ debossing pack effect.jfif",
+          "row": 55
+        }
+      }
+    },
+    "CAPS & CLOSURES": {
+      "DISPENSING SYSTEM": {
+        "Screw On + Flip Top Cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__screw-on-flip-top-cap.jpeg",
+          "description": "A flip top bottle cap is a simple cap by design that is made up of two pieces connected together by a hinge.",
+          "sourceHint": "playbook attributes/ screw on + flip top.jpg",
+          "row": 56
+        },
+        "Screw On Cap + Plug": {
+          "image": "assets/playbook/caps-closures__dispensing-system__screw-on-cap-plug.png",
+          "description": "The screw on cap is screwed around the threads while the plug is attached to the the mouth of the bottle giving a passage to dispense the product.",
+          "sourceHint": "playbook attributes/ screw on cap + plug.png",
+          "row": 57
+        },
+        "Screw On Cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__screw-on-cap.png",
+          "description": "A cap that screws on to a thread around the opening of a jar, bottle, etc to form a seal",
+          "sourceHint": "playbook attributes/ screw on cap.png",
+          "row": 58
+        },
+        "Screw On + Applicator": {
+          "image": "assets/playbook/caps-closures__dispensing-system__screw-on-applicator.jpeg",
+          "description": "A cap that screws onto a thread around the opening of a jar, bottle, etc to form a seal along with a applicator to apply the product directly.",
+          "sourceHint": "playbook attributes/ screw on + applicator.jpg",
+          "row": 59
+        },
+        "Snap Fit + Flip Top": {
+          "image": "assets/playbook/caps-closures__dispensing-system__snap-fit-flip-top.jpeg",
+          "description": "Flip Top caps are a type of dispensing cap that allow the user to dispense product by squeezing the container without unscrewing the cap.",
+          "sourceHint": "playbook attributes/ snap fit + flip top.jpg",
+          "row": 60
+        },
+        "Snap Fit + Applicator": {
+          "image": null,
+          "description": "A snap-fit is an assembly method used to attach flexible parts, usually plastic, to form the final product by pushing the parts' interlocking components .",
+          "sourceHint": "playbook attributes/",
+          "row": 61
+        },
+        "Lotion Pump": {
+          "image": "assets/playbook/caps-closures__dispensing-system__lotion-pump.jpeg",
+          "description": "Lotion pumps suctions air to withdraw the lotion or cosmetic product from the bottom of the bottle to the consumer's hand",
+          "sourceHint": "playbook attributes/ lotion pump.jpeg",
+          "row": 62
+        },
+        "Serum Pump": {
+          "image": "assets/playbook/caps-closures__dispensing-system__serum-pump.jpeg",
+          "description": "A pump used to dispense concentrated amount of ingredients formulated in a hydrophilic base with few fatty acids",
+          "sourceHint": "playbook attributes/ serum pump.jpg",
+          "row": 63
+        },
+        "Spray Pump": {
+          "image": "assets/playbook/caps-closures__dispensing-system__spray-pump.jpeg",
+          "description": "Pump spray means a packaging system in which the product ingredients within the container are not under pressure and in which the product is expelled only while a pumping action is applied to a button, trigger or other actuator.",
+          "sourceHint": "playbook attributes/ spray pump.jpg",
+          "row": 64
+        },
+        "Closed Top": {
+          "image": null,
+          "description": null,
+          "sourceHint": "playbook attributes/",
+          "row": 65
+        },
+        "Spout Cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__spout-cap.png",
+          "description": "Spout caps, also known as yorker caps, offer controlled dispensing with their cone-shaped top.",
+          "sourceHint": "playbook attributes/ spout caps.png",
+          "row": 66
+        },
+        "Lug cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__lug-cap.png",
+          "description": "Lug caps are a type of metal cap used to seal glass bottles and jars, using a unique threading system. Rather than having a continuous thread, these caps have lugs\u2013angled metal tabs positioned on the inside of the cap's skirt that grip the threads of the container as the cap is twisted into place",
+          "sourceHint": "playbook attributes/ Lug caps.png",
+          "row": 67
+        },
+        "Disc top cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__disc-top-cap.jpeg",
+          "description": "Disc Top caps are a type of dispensing cap that allow the user to dispense product without unscrewing the cap. When light pressure is applied to the recessed region on the top of the cap a dispensing \u201corifice\u201d is exposed.",
+          "sourceHint": "playbook attributes/ disc top caps.jpg",
+          "row": 68
+        },
+        "2 orifice Pump": {
+          "image": "assets/playbook/caps-closures__dispensing-system__2-orifice-pump.png",
+          "description": "The two orifice pump is a pump having two orifices in it releasing the different product from both the orifices at the same time when the pump is pressed.",
+          "sourceHint": "playbook attributes/ 2 orifice pump.png",
+          "row": 69
+        },
+        "Twist & Turn Cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__twist-turn-cap.jpeg",
+          "description": "The caps which are opened or closed by the mechanism of twisting & turning of caps.",
+          "sourceHint": "playbook attributes/ twist & turn cap.jpg",
+          "row": 70
+        },
+        "Screw On Cap with Lid": {
+          "image": "assets/playbook/caps-closures__dispensing-system__screw-on-cap-with-lid.png",
+          "description": "The screw on cap is screwed onto the threads & lid is present onto the mouth to preserve the product.",
+          "sourceHint": "playbook attributes/ screw on cap with lid.png",
+          "row": 71
+        },
+        "Face Applicator": {
+          "image": "assets/playbook/caps-closures__dispensing-system__face-applicator.png",
+          "description": "A device used to apply the product directly.",
+          "sourceHint": "playbook attributes/ Face applicator.png",
+          "row": 72
+        },
+        "Foam Pump": {
+          "image": "assets/playbook/caps-closures__dispensing-system__foam-pump.jpeg",
+          "description": "A foam pump, or squeeze foamer and dispensing device is a non-aerosol way of dispensing liquid materials.[1] The foam pump outputs the liquid in the form of foam and it is operated by squeezing.",
+          "sourceHint": "playbook attributes/ foam pump.jpg",
+          "row": 73
+        },
+        "Foam Applicator": {
+          "image": "assets/playbook/caps-closures__dispensing-system__foam-applicator.png",
+          "description": "Foam applicators are devices used to apply liquids, or foams , and other materials to a variety of different types of surfaces.",
+          "sourceHint": "playbook attributes/ Foam applicator.png",
+          "row": 74
+        },
+        "Flip Spout Cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__flip-spout-cap.jpeg",
+          "description": "Flip Top caps are a type of dispensing cap that allow the user to dispense product by squeezing the container without unscrewing the cap",
+          "sourceHint": "playbook attributes/ flip spout cap.jpg",
+          "row": 75
+        },
+        "Aerosol Valve + Actuator": {
+          "image": "assets/playbook/caps-closures__dispensing-system__aerosol-valve-actuator.jpeg",
+          "description": "The aerosol valves are devices that release products in spray mode from containers under pressure & actuator controls the fineness of the product spray, as well as the amount of product that is dispensed.",
+          "sourceHint": "playbook attributes/ aerosol valve + actuator.jpg",
+          "row": 76
+        },
+        "Aerosol Valve + Spray through Cap": {
+          "image": "assets/playbook/caps-closures__dispensing-system__aerosol-valve-spray-through-cap.png",
+          "description": "Aerosol Valves are devices that release products in spray mode different spray modes from containers under pressure",
+          "sourceHint": "playbook attributes/ aerosol valve + spray through cap.png",
+          "row": 77
+        },
+        "Airless Pump": {
+          "image": "assets/playbook/caps-closures__dispensing-system__airless-pump.jpeg",
+          "description": "An Airless Pump Bottle is a non-pressurized vacuum dispensing system that utilizes a mechanical pump in a bottle",
+          "sourceHint": "playbook attributes/ airless pump.jpg",
+          "row": 78
+        },
+        "Dropper": {
+          "image": "assets/playbook/caps-closures__dispensing-system__dropper.jpeg",
+          "description": "A short glass tube that has a rubber end with air in it. A dropper is used for measuring drops of liquids.",
+          "sourceHint": "playbook attributes/ dropper.jpg",
+          "row": 79
+        }
+      },
+      "CAP MOC": {
+        "PP": {
+          "image": "assets/playbook/caps-closures__cap-moc__pp.png",
+          "description": "Polypropylene Caps are known for good impact strength, durability, cost effectiveness, thermal resistance, and pliability.",
+          "sourceHint": "playbook attributes/ pp flip top caps.png",
+          "row": 80
+        },
+        "Metal": {
+          "image": "assets/playbook/caps-closures__cap-moc__metal.png",
+          "description": "The metal caps are usually made of steel and aluminum. They have a wide range of temperature tolerance and are resistant to fracture from impact. The steel caps are usually coated with an anti-corrosive coating of chrome plate or tin plate",
+          "sourceHint": "playbook attributes/ metal caps.png",
+          "row": 81
+        },
+        "HDPE": {
+          "image": "assets/playbook/caps-closures__cap-moc__hdpe.jpeg",
+          "description": "HDPE is a high-density plastic with a semi- to non-porous surface that is very stiff, has a good temperature resistance and water vapor barrier. It makes for excellent push fit caps and plugs, offering smooth and simple assembly, and can protect package contents from damage.",
+          "sourceHint": "playbook attributes/ HDPE cap moc. png",
+          "row": 82
+        },
+        "Cork": {
+          "image": "assets/playbook/caps-closures__cap-moc__cork.png",
+          "description": "a round piece of cork that you push into the end of a bottle to close it, especially a bottle of wine",
+          "sourceHint": "playbook attributes/ cork.png",
+          "row": 83
+        },
+        "PS": {
+          "image": "assets/playbook/caps-closures__cap-moc__ps.jpeg",
+          "description": "PS plastic bottles are often an economic alternative to other plastic containers. Polystyrene is known for its clear appearance and rigidity, making these bottles great for applications where product visibility is a must",
+          "sourceHint": "playbook attributes/ PS cap moc.jpg",
+          "row": 84
+        },
+        "SAN": {
+          "image": "assets/playbook/caps-closures__cap-moc__san.png",
+          "description": "SAN plastic is rigid, transparent, tough, resistant to greases, stress cracking and crazing, easily processed and resistant to food stains",
+          "sourceHint": "playbook attributes/ SAN cap moc.png",
+          "row": 85
+        }
+      },
+      "CAP COLOR": {
+        "Opaque": {
+          "image": "assets/playbook/caps-closures__cap-color__opaque.jpeg",
+          "description": "Not transmitting or reflecting light or radiant energy; impenetrable to sight",
+          "sourceHint": "playbook attributes/ opaque cap.jpg",
+          "row": 86
+        },
+        "Metallic MB": {
+          "image": "assets/playbook/caps-closures__cap-color__metallic-mb.jpeg",
+          "description": "Masterbatch (MB) is a solid additive used for coloring or imparting other properties to plastic. Masterbatch is a concentrated mixture of pigments and/or additives which is manufactured by encapsulation during a heat process or twin screw extrusion into a carrier matrix resin, which is then cooled and further cut into a granular shape.",
+          "sourceHint": "playbook attributes/ metallic mb.jpg",
+          "row": 87
+        },
+        "Transparent": {
+          "image": "assets/playbook/caps-closures__cap-color__transparent.png",
+          "description": "If you are able to see clearly through an object, it is allowing light to pass through it and is transparent.",
+          "sourceHint": "playbook attributes/ Transparent cap colo.png",
+          "row": 88
+        },
+        "Transluscent": {
+          "image": "assets/playbook/caps-closures__cap-color__transluscent.png",
+          "description": "Not completely clear or transparent but clear enough to allow light to pass through.",
+          "sourceHint": "playbook attributes/ translucent cap color.png",
+          "row": 89
+        },
+        "Opaque Bi-injection": {
+          "image": "assets/playbook/caps-closures__cap-color__opaque-bi-injection.jpeg",
+          "description": "A bi-injection molding process involves injection of two different materials into a mold at separate injection locations, which are controlled independently by two different injection units having a opaque surface.",
+          "sourceHint": "playbook attributes/ opaque bi-injection.jpg",
+          "row": 90
+        },
+        "Transluscent Bi-injection": {
+          "image": "assets/playbook/caps-closures__cap-color__transluscent-bi-injection.png",
+          "description": "A bi-injection molding process involves injection of two different materials into a mold at separate injection locations, which are controlled independently by two different injection units giving a translucent surface .",
+          "sourceHint": "playbook attributes/ translucent bi- injection.jfif",
+          "row": 91
+        },
+        "Transluscent + Opaque": {
+          "image": "assets/playbook/caps-closures__cap-color__transluscent-opaque.png",
+          "description": "Translucent + opaque is the effect when one cannot see clearly through the object.",
+          "sourceHint": "playbook attributes/ Translucent+ opaque.png",
+          "row": 92
+        }
+      },
+      "CAP FINISH 1": {
+        "Metal Sleeve": {
+          "image": "assets/playbook/caps-closures__cap-finish-1__metal-sleeve.jpeg",
+          "description": "A sleeve made from metal is wrapped around the cap surface to give an aesthetic look to the cap.",
+          "sourceHint": "playbook attributes/ metal sleeve.jpg",
+          "row": 93
+        },
+        "UV Metalisation": {
+          "image": "assets/playbook/caps-closures__cap-finish-1__uv-metalisation.jpeg",
+          "description": "UV Spray and plastic Metallizing is the combination of UV painting(UV curable) and vacuum evaporation of aluminium coating. It is an ideal plastic materials surface treatment",
+          "sourceHint": "playbook attributes/ UV metallization.jpg",
+          "row": 94
+        },
+        "Gloss": {
+          "image": "assets/playbook/caps-closures__cap-finish-1__gloss.jpeg",
+          "description": "A reflective or shiny surface, usually on a photograph but also sometimes on metal, paper, paint, etc.",
+          "sourceHint": "playbook attributes/ glossy cap finish.jpg",
+          "row": 95
+        },
+        "Matt": {
+          "image": "assets/playbook/caps-closures__cap-finish-1__matt.jpeg",
+          "description": "A dull finish or surface, as opposed to a shiny one",
+          "sourceHint": "playbook attributes/ matt cap finish.jpg",
+          "row": 96
+        },
+        "Hydrographic Printing/ Neck Sleeve": {
+          "image": "assets/playbook/caps-closures__cap-finish-1__hydrographic-printing-neck-sleeve.png",
+          "description": "It is a method of applying printed designs to three-dimensional surfaces. The resulting combinations may be considered decorative art or applied art. The hydrographic process can be used on metal, plastic, glass, hard woods, and various other materials",
+          "sourceHint": "playbook attributes/ hydrographic printing.png",
+          "row": 97
+        },
+        "Matt + Gloss": {
+          "image": "assets/playbook/caps-closures__cap-finish-1__matt-gloss.jpeg",
+          "description": "A matte finish is a low gloss sheen that's shinier than flat paint but less shiny than satin or eggshell.",
+          "sourceHint": "playbook attributes/ matt+ gloss.jfif",
+          "row": 98
+        }
+      },
+      "CAP EMBELLISHMENT 1": {
+        "Pad Printing": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__pad-printing.png",
+          "description": "A printing process that can transfer a 2-D image onto a 3-D object",
+          "sourceHint": "playbook attributes/ pad printing.jfif",
+          "row": 99
+        },
+        "Foil Stamping": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__foil-stamping.png",
+          "description": "Foil stamping is the application of metallic print and foil on materials such as plastics, paper, and card, using heat and pressure.",
+          "sourceHint": "playbook attributes/ foil stamping.jfif",
+          "row": 100
+        },
+        "Laser Etching": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__laser-etching.png",
+          "description": "Laser etching is a process that creates marks on parts and products by melting their surface.",
+          "sourceHint": "playbook attributes/ laser etching.jpg",
+          "row": 101
+        },
+        "Knurling / Grips": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__knurling-grips.png",
+          "description": "Knurling is a manufacturing process, typically conducted on a lathe, whereby a pattern of straight, angled or crossed lines is rolled into the material.",
+          "sourceHint": "playbook attributes/ knurling or grips.jfif",
+          "row": 102
+        },
+        "RO Caps": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__ro-caps.png",
+          "description": "They are widely used in fragrance /Candle & food processing .These are manufactured using optimum quality tin sheet or Aluminium.",
+          "sourceHint": "playbook attributes/ RO caps.jfif",
+          "row": 103
+        },
+        "Wooden/ Marble Finish": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__wooden-marble-finish.png",
+          "description": "The finish which gives the effect of wooden surface to eyes.",
+          "sourceHint": "playbook attributes/ wooden or marble finish.jfif",
+          "row": 104
+        },
+        "Metallic Finish": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__metallic-finish.jpeg",
+          "description": "Metal finishing is an all-encompassing term used to describe the process of placing some type of metal coating on the surface of a metallic part, typically referred to as a substrate",
+          "sourceHint": "playbook attributes/ metallic finish .jpg",
+          "row": 105
+        },
+        "Marble Finish": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__marble-finish.jpeg",
+          "description": "The finish which gives a marble finish and aesthetic appeal.",
+          "sourceHint": "playbook attributes/ marble finish.png",
+          "row": 106
+        },
+        "Metallic Matt Finish": {
+          "image": null,
+          "description": null,
+          "sourceHint": "playbook attributes/",
+          "row": 107
+        },
+        "Matt Finish": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__matt-finish.png",
+          "description": "A dull finish or surface, as opposed to a shiny one",
+          "sourceHint": "playbook attributes/ matt finish cap.png",
+          "row": 108
+        },
+        "Bi-Color": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__bi-color.png",
+          "description": "Bi- color is the two colors caps that are present all together.",
+          "sourceHint": "playbook attributes/ Bi- color caps.png",
+          "row": 109
+        },
+        "Emboss/Deboss": {
+          "image": "assets/playbook/caps-closures__cap-embellishment-1__emboss-deboss.jpeg",
+          "description": "The process of creating a raised design is embossing/ the process of creating an indent on the surface is debossing.",
+          "sourceHint": "playbook attributes/ emboss caps.jfif debossed caps.jpeg",
+          "row": 110
+        }
+      }
+    }
+  }
+}

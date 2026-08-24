@@ -1,0 +1,62 @@
+[
+  {
+    "sheet": "Protein Jars",
+    "rows_read": 158,
+    "rows_written": 134,
+    "rows_skipped": 24,
+    "skipped_reasons": {
+      "duplicate natural key": 19,
+      "missing supplier": 5
+    }
+  },
+  {
+    "sheet": "Pumps",
+    "rows_read": 357,
+    "rows_written": 58,
+    "rows_skipped": 299,
+    "skipped_reasons": {
+      "duplicate natural key": 180,
+      "missing supplier": 119
+    }
+  },
+  {
+    "sheet": "Personal care Bottles",
+    "rows_read": 824,
+    "rows_written": 419,
+    "rows_skipped": 405,
+    "skipped_reasons": {
+      "duplicate natural key": 359,
+      "missing supplier": 46
+    }
+  },
+  {
+    "sheet": "Personal care Jars",
+    "rows_read": 418,
+    "rows_written": 128,
+    "rows_skipped": 290,
+    "skipped_reasons": {
+      "duplicate natural key": 225,
+      "missing supplier": 65
+    }
+  },
+  {
+    "sheet": "Closures",
+    "rows_read": 499,
+    "rows_written": 110,
+    "rows_skipped": 389,
+    "skipped_reasons": {
+      "duplicate natural key": 366,
+      "missing supplier": 23
+    }
+  },
+  {
+    "sheet": "Ketchup bottles and caps",
+    "rows_read": 35,
+    "rows_written": 17,
+    "rows_skipped": 18,
+    "skipped_reasons": {
+      "duplicate natural key": 9,
+      "missing supplier": 9
+    }
+  }
+]
